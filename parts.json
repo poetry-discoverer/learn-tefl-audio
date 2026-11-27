@@ -1,10 +1,10 @@
 {
  "tefl": {
-  "title": "Learn TEFL",
+  "title": "TeacherRecord",
   "parts": [
    {
     "file": "course-tefl-part-1.mp3",
-    "bytes": 64075294,
+    "bytes": 64075300,
     "secs": 10679,
     "lessons": [
      [
@@ -47,7 +47,7 @@
    },
    {
     "file": "course-tefl-part-2.mp3",
-    "bytes": 69456862,
+    "bytes": 69456868,
     "secs": 11576,
     "lessons": [
      [
@@ -86,8 +86,8 @@
    },
    {
     "file": "course-tefl-part-3.mp3",
-    "bytes": 34751566,
-    "secs": 5792,
+    "bytes": 49920388,
+    "secs": 8320,
     "lessons": [
      [
       "tefl-18",
@@ -100,6 +100,30 @@
      [
       "tefl-20",
       "عالم تيفل ٢٠: التخطيط للدرس وطريقة PPP"
+     ],
+     [
+      "tefl-21",
+      "عالم تيفل ٢١: طريقة اختبار-تدريس-اختبار (TTT)"
+     ],
+     [
+      "tefl-22",
+      "عالم تيفل ٢٢: التعلم بالمهام (TBL)"
+     ]
+    ]
+   }
+  ]
+ },
+ "tefl2": {
+  "title": "TeacherRecord",
+  "parts": [
+   {
+    "file": "course-tefl2-part-1.mp3",
+    "bytes": 3261076,
+    "secs": 543,
+    "lessons": [
+     [
+      "tefl2-01",
+      "كورس TEFL العملي ١: ليه الإنجليزي؟ اللغة والعالم"
      ]
     ]
    }
